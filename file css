@@ -1,0 +1,20 @@
+body {
+    background-color: #FFFFEO; /* warna kuning cerah */
+    font-family: Arial, sans-serif; /* jenis huruf yang bersih dan mudah dibaca "/
+    color: #191970; /" warna teks utama (Biru Gelap) */
+}
+
+.Kaertu-profil {
+     width: 300px;
+     margin: 58px auto; /* 58px jarak atas atau bawah, auto menengahkan KIRI/KANAN */
+     Padding: 20px;
+     backgroung-color: white;
+     border-radius: 15px; /*membuat sudut menjadi melengkung */
+     box-shadow: 0 4px 8px "gba(0,0,0,0,1); /*Efek bayagan */
+     text-align: center; /" menengahkan semua teks di dalam kartu */
+}
+
+
+.Kartu-profil img {
+   width: 150px;
+   border-radius" 50%; /* Trik untuk membuat gambar persegi menjadi 
